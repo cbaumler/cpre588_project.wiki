@@ -1,5 +1,3 @@
-#Introduction
-
 According to Alqassem and Svetinovic in their paper “Towards Reference Architecture for Cryptocurrencies: Bitcoin Architectural Analysis,” a new financial technology labeled a “cryptocurrency” is emerging where digital money is treated as a currency, a global digital payment system, and a peer-to-peer electronic financial institution. They go on to describe how cryptocurrencies work by providing a public ledger for storing transactions that is distributed across all the nodes in a peer-to-peer network.
 
 Several different cryptocurrencies have been created, with "Bitcoin" being the most recognizable name. The technology associated with the Bitcoin "system" covers many areas, including something known as Bitcoin "mining". Bitcoin mining involves specialized processing nodes designed to support validation of Bitcoin transactions through the use of 256-bit hash codes, using the NSA's standardized SHA-256 hashing algorithm. 
